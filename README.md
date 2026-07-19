@@ -2,11 +2,7 @@
 
 Portfolio repository for a Medical Image Processing course: **lung threshold segmentation** (Ex1) and **bronchial-tree region growing & labeling** (Ex2).
 
-**Documentation site:** after enabling GitHub Pages (branch `main` → `/docs`), the site will be at:
-
-`https://<your-username>.github.io/medical-image-processing/`
-
-(Replace with your GitHub username and repository name.)
+**Documentation site:** https://nitzanv2.github.io/medical-image-processing/
 
 ## Contents
 
