@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Medical imaging data (never publish)
+*.nii
+*.nii.gz
+data/
+**/GroundTruths/
+**/MIP Data/
+**/MIP_Data/
+
+# Runtime outputs (large volumes)
+**/Results/*.nii.gz
+**/Results/*.nii
+**/results/*.nii.gz
+**/results/*.nii
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
